@@ -22,16 +22,15 @@ I work in defensive security: SOC alert triage, detection engineering, and threa
 `Linux` `Windows` `KVM` `libvirt` `Open vSwitch` `OPNsense`
 
 **Programming**
-`C#` `Python` `C` `Bash` `SQL` `PHP`
+`Python` `Bash` `C` `C#` `SQL` `PHP`
 
 ## My Wroks
 
-| Project Title | What It Is About | Technologies Used | Direct Link |
-| --- | --- | --- | --- |
-| **Blue Team Lab** | Segmented single-host security lab for network isolation, monitoring, and forensic investigation, with a firewall enforcing policy between networks. | Ubuntu, KVM/QEMU, libvirt, Open vSwitch, OPNsense, Wazuh, VLANs | [Repository](REPO_URL_BLUE_TEAM_LAB) |
-| **PacketHorn** | Windows network intrusion detection and response tool. Captures live traffic, applies signature and behavior-based rules, maps alerts to MITRE ATT&CK, and can block threats. | C#, .NET, SharpPcap, Npcap, Terminal.Gui, YAML, Windows Firewall | [Repository](REPO_URL_PACKETHORN) |
-| **EnvelopeX** | Email forensics tool. Validates SPF, DKIM, and DMARC, extracts URLs, IPs, and hashes, and inspects headers, routing, and attachments. | Python, Flask, HTML, CSS, JavaScript | [Repository](REPO_URL_ENVELOPEX) |
-
+| Project Title | What It Is About | Technologies Used |
+| --- | --- | --- |
+| [**Blue Team Lab**](https://github.com/mandal-suman/blue-team-lab) | Segmented single-host security lab for network isolation, monitoring, and forensic investigation, with a firewall enforcing policy between networks. | `Ubuntu` `KVM/QEMU` `libvirt` `Open vSwitch` `OPNsense` `Wazuh` `VLANs` |
+| [**PacketHorn**](https://github.com/mandal-suman/PacketHorn) | Windows network intrusion detection and response tool. Captures live traffic, applies signature and behavior-based rules, maps alerts to MITRE ATT&CK, and can block threats. | `C# .NET` `SharpPcap` `Npcap` `Terminal.Gui` `YAML` `Windows Firewall` |
+| [**EnvelopeX**](https://github.com/mandal-suman/EnvelopeX) | Email forensics tool. Validates SPF, DKIM, and DMARC, extracts URLs, IPs, and hashes, and inspects headers, routing, and attachments. | `Python` `Flask` `HTML` `CSS` `JavaScript` |
 ## Platforms I Use
 
 [TryHackMe](https://tryhackme.com/p/suman.mandal) · LetsDefend
